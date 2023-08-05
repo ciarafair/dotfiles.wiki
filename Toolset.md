@@ -1,0 +1,47 @@
+## Font & Unicode
+
+Font used in screenshots is the NerdFont patched version of [M Plus 1](https://mplusfonts.github.io/)
+Dependant Unicode for Tmux to function:  
+
+|Unicode|Symbol|Source|
+|----|----|----|
+|\uE0B0||[Extra Powerline Symbols](https://github.com/ryanoasis/powerline-extra-symbols)|
+|\uE0B1||[Extra Powerline Symbols](https://github.com/ryanoasis/powerline-extra-symbols)|
+|\uE0B2||[Extra Powerline Symbols](https://github.com/ryanoasis/powerline-extra-symbols)|
+|\uE0B3||[Extra Powerline Symbols](https://github.com/ryanoasis/powerline-extra-symbols)|
+
+## 🐚 Unix Shells
+
+|Name|Config|
+|----|----|
+|ZSH<sup> *_Oh-My-ZSH_</sup>|[Yes](https://github.com/ciarafair/dotfiles/blob/main/zshrc)|
+|Bash|[Yes](https://github.com/ciarafair/dotfiles/blob/main/bashrc)|
+
+## 💻 Terminal Emulators
+
+|Name|Config|
+|----|----|
+|iTerm2|[Yes](https://github.com/ciarafair/dotfiles/tree/main/iterm2)|
+
+## 📦 Package Managers
+
+|Name|Config|
+|----|----|
+|HomeBrew|[Yes](https://github.com/ciarafair/dotfiles/blob/main/Aptfile)|
+|Apt|[Yes](https://github.com/ciarafair/dotfiles/blob/main/Brewfile)|
+|Antigen|No|
+
+## 🔭 Universal Applications
+
+|Name|Config|
+|----|----|
+|Neofetch|[Yes](https://github.com/ciarafair/dotfiles/tree/main/neofetch)|
+|NNN|[Yes](https://github.com/ciarafair/dotfiles/tree/main/nnn)|
+|Exa|No|
+|Fio|No|
+
+## 📝 Text Editors
+Neovimv<sup> *_lazy.vim_</sup>
+- Telescope
+- Which-key
+- Dashboard
