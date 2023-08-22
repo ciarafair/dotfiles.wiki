@@ -21,7 +21,8 @@ Dependant Unicode for Tmux to function:
 
 |Name|Config|
 |----|----|
-|iTerm2|[Yes](https://github.com/ciarafair/dotfiles/tree/main/iterm2)|
+|iTerm2|No|
+|Alacritty|[Yes](https://github.com/ciarafair/dotfiles/tree/main/alacritty)|
 
 ## 📦 Package Managers
 
