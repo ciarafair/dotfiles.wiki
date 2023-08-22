@@ -1,6 +1,6 @@
 ## Font & Unicode
 
-Font used in screenshots is the NerdFont patched version of [M Plus 1](https://mplusfonts.github.io/)
+Font used in screenshots is the NerdFont patched version of [Iosevka](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/Iosevka)
 Dependant Unicode for Tmux to function:  
 
 |Unicode|Symbol|Source|
