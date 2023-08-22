@@ -36,8 +36,8 @@ Dependant Unicode for Tmux to function:
 
 |Name|Config|
 |----|----|
-|Neofetch|[Yes](https://github.com/ciarafair/dotfiles/tree/main/neofetch)|
-|NNN|[Yes](https://github.com/ciarafair/dotfiles/tree/main/nnn)|
+|Neofetch|[Yes](https://github.com/ciarafair/dotfiles/tree/main/zsh/neofetch)|
+|NNN|[Yes](https://github.com/ciarafair/dotfiles/tree/main/zsh/nnn)|
 |Exa|No|
 |Fio|No|
 
