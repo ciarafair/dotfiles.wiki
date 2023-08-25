@@ -10,7 +10,7 @@ and run the install script:
 
 ```bash
 cd $HOME/.config
-sudo ./install.sh
+sudo scripts/install.sh
 ```
 
 # Manual Installation
